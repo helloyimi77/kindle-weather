@@ -1,17 +1,17 @@
 {
-  "updated": "2026年12月09日 14:32 更新",
-  "current_icon": "☂",
-  "current_weather": "雨",
-  "pressure": 1015.0,
-  "pressure_delta_24h": 10.0,
-  "temperature": 11.0,
-  "humidity": 100,
-  "wind_direction_deg": 20.0,
-  "wind_direction": "北北東",
+  "updated": "2026年12月10日 04:20 更新",
+  "current_icon": "☁",
+  "current_weather": "くもり",
+  "pressure": 1020.0,
+  "pressure_delta_24h": 7.0,
+  "temperature": 10.0,
+  "humidity": 82,
+  "wind_direction_deg": 10.0,
+  "wind_direction": "北",
   "wind_arrow": "↓",
   "wind_speed": 6.7,
   "precipitation_probability": 100,
   "cloud_okta": 7,
-  "dewpoint": 11.0,
-  "cloud_base_km": 0.1
+  "dewpoint": 7.0,
+  "cloud_base_km": 0.3
 }
