@@ -1,17 +1,17 @@
 {
-  "updated": "2026年12月26日 23:28 更新",
-  "current_icon": "❄",
-  "current_weather": "雪",
+  "updated": "2026年12月27日 04:03 更新",
+  "current_icon": "☀",
+  "current_weather": "晴れ",
   "pressure": 1012.0,
-  "pressure_delta_24h": 15.0,
-  "temperature": 4.0,
-  "humidity": 35,
+  "pressure_delta_24h": 14.0,
+  "temperature": 1.0,
+  "humidity": 51,
   "wind_direction_deg": 330.0,
   "wind_direction": "北北西",
   "wind_arrow": "↘",
-  "wind_speed": 6.2,
-  "precipitation_probability": null,
-  "cloud_okta": 7,
-  "dewpoint": -10.0,
-  "cloud_base_km": 0.6
+  "wind_speed": 3.1,
+  "precipitation_probability": 0,
+  "cloud_okta": 2,
+  "dewpoint": -8.0,
+  "cloud_base_km": 1.5
 }
