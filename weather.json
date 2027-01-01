@@ -1,17 +1,17 @@
 {
-  "updated": "2027年01月01日 09:16 更新",
+  "updated": "2027年01月01日 16:13 更新",
   "current_icon": "☀",
   "current_weather": "晴れ",
-  "pressure": 991.0,
-  "pressure_delta_24h": -27.0,
-  "temperature": 9.0,
-  "humidity": 76,
-  "wind_direction_deg": null,
-  "wind_direction": "静穏",
-  "wind_arrow": "・",
-  "wind_speed": 1.5,
+  "pressure": 995.0,
+  "pressure_delta_24h": -14.0,
+  "temperature": 8.0,
+  "humidity": 39,
+  "wind_direction_deg": 320.0,
+  "wind_direction": "北西",
+  "wind_arrow": "↘",
+  "wind_speed": 16.5,
   "precipitation_probability": 0,
   "cloud_okta": 2,
-  "dewpoint": 5.0,
-  "cloud_base_km": 0.6
+  "dewpoint": -5.0,
+  "cloud_base_km": 0.9
 }
